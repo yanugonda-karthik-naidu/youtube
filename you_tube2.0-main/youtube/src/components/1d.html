@@ -1,0 +1,42 @@
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> java script of buttons</title>
+    </head>
+    <body>
+        <button id="btn1">Button 1</button>
+        <button id="btn2">Button 2</button>
+        <button id="btn3">Button 3</button>
+        <p id="result"></p>
+
+        <script>
+            const btn1=document.getElementById("btn1");
+            const btn2=document.getElementById("btn2");
+            const btn3=document.getElementById("btn3");
+            const result=document.getElementById("result");
+
+            function handleButton1(){
+                result.textContent="you clicked button 1";
+                btn1.style.color="red";
+                btn1.style.background="pink";
+            }
+
+            function handleButton2(){
+                result.textContent="you clicked button 2";
+                btn2.style.color="white";
+                btn2.style.background="black";
+            }
+
+            function handleButton3(){
+                result.textContent="you clicked button 3";
+                btn3.style.color="yellow"
+                btn3.style.background="blue"
+            }
+            btn1.addEventListener("click",handleButton1);
+            btn2.addEventListener("click",handleButton2);
+            btn3.addEventListener("click",handleButton3);
+        </script>
+    </body>
+</html>
