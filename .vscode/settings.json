@@ -1,0 +1,10 @@
+{
+    "chat.agent.thinkingStyle": "expanded",
+    "chat.mcp.discovery.enabled": {
+        "claude-desktop": true,
+        "cursor-global": true,
+        "cursor-workspace": true
+    },
+    "chat.useCloudButtonV2": false,
+    "inlineChat.enableV2": true
+}
